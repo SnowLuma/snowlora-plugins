@@ -96,3 +96,7 @@ node --test tools/validate-index.test.mjs tools/pack-plugin.test.mjs
 | [docs/snowlora-plugin.schema.json](docs/snowlora-plugin.schema.json) | `snowlora-plugin.json` 的机器可读定义 | 写插件的人 |
 | [docs/development.md](docs/development.md) | 主进程入口模板、console token 桥、设计 token 清单、动效与踩坑经验、日志与调试、提交前自检 | 写插件的人 |
 | [docs/submit.md](docs/submit.md) | 改版本号、本地测试、`tools/pack-plugin.mjs`、在自己仓库发 release、改索引、提 PR、撤回 | 发版的人 |
+
+## 致谢
+
+本索引里的插件都运行在加载器 [SnowLora](https://github.com/SnowLuma/SnowLora) 由 MliKiowa（手瓜一十雪）开发，SnowLuma 维护，MIT 许可。
