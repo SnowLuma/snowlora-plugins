@@ -1,0 +1,9 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-11-10T09:26:36Z",
+  "snowlora": {
+    "version": "0.3.0",
+    "url": "https://github.com/SnowLuma/SnowLora/releases/latest"
+  },
+  "plugins": []
+}
