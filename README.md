@@ -99,4 +99,4 @@ node --test tools/validate-index.test.mjs tools/pack-plugin.test.mjs
 
 ## 致谢
 
-本索引里的插件都运行在加载器 [SnowLora](https://github.com/SnowLuma/SnowLora) 由 MliKiowa（手瓜一十雪）开发，SnowLuma 维护，MIT 许可。
+本索引里的插件都运行在加载器 [SnowLora](https://github.com/SnowLuma/SnowLora) 由 MliKiowa开发，SnowLuma 维护，MIT 许可。
