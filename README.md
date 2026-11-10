@@ -38,13 +38,13 @@ SnowLora 是 QQNT（QQ 9.9.x，Electron 40）的外部注入器：`snowlora.exe`
 
 ## 插件列表
 
-暂未上架。`plugins.json` 的 `plugins` 目前是空数组：三个官方插件会在各自的源码仓库建好、release 就绪后陆续上架。
+当前索引收录 `qqnt-liuli-theme` 和 `ll-cdp`。`qq-enhance` 应作者要求不进索引，只从作者仓库发布。
 
 | id | 名称 | 用途 | 安装器是否随附 |
 |---|---|---|---|
-| `qqnt-liuli-theme` | 琉璃主题 | 毛玻璃风格的 QQNT 主题，支持壁纸、配色和动效 | 是 |
-| `qq-enhance` | QQ 增强 | 消息与界面的实用增强 | 否，从设置页安装 |
-| `ll-cdp` | 调试桥 | 给开发者用的本地调试接口，默认关闭 | 否，从设置页安装 |
+| `qqnt-liuli-theme` | 琉璃主题 | 毛玻璃风格的 QQNT 主题，支持壁纸、配色和动效 | 是（索引里有，可在线更新） |
+| `qq-enhance` | QQ 增强 | 消息与界面的实用增强 | 否；不在索引里，到 [LilycleHeart/qqnt-enhance](https://github.com/LilycleHeart/qqnt-enhance/releases) 下载 zip，用设置页「从本地安装」 |
+| `ll-cdp` | 调试桥 | 给开发者用的本地调试接口，默认关闭 | 否，从设置页在线安装 |
 
 三个插件的 `minSnowLora` 都是 `0.3.0`。安装器（`build.ps1`）只把本体和琉璃主题打进安装包；`qq-enhance`、`ll-cdp` 不随安装器分发。
 
