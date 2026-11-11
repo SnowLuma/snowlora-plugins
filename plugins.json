@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-11T08:18:08Z",
+  "updatedAt": "2026-11-11T09:20:42Z",
   "snowlora": {
     "version": "0.3.0",
     "url": "https://github.com/SnowLuma/SnowLora/releases/latest"
@@ -25,12 +25,12 @@
       "author": "LilycleHeart",
       "repo": "LilycleHeart/qqnt-liuli-theme",
       "description": "毛玻璃风格的 QQNT 主题，支持壁纸、配色和动效",
-      "version": "1.3.5+snowlora.3",
+      "version": "1.3.5+snowlora.4",
       "minSnowLora": "0.3.0",
-      "url": "https://github.com/LilycleHeart/qqnt-liuli-theme/releases/download/v1.3.5%2Bsnowlora.3/qqnt-liuli-theme-1.3.5%2Bsnowlora.3.zip",
-      "sha256": "546eac06a56ff8019738ec5e11e81e85b4b4b47214eab9531568e3c277d9dd1a",
-      "size": 209069,
-      "notes": "# 琉璃 1.3.5+snowlora.3（SnowLora 版）\n\n适配 Windows QQ 9.9.36-53644、SnowLora 0.3.0。其他 QQ 版本尚未验证。\n\n## 修复\n\n- 修复多选自己的消息时勾选框被裁掉一半；选中消息增加淡底，未选勾选框更清晰。\n- 修复多选底部操作栏仍显示输入框悬浮按钮、操作文字贴底的问题。\n- 修复浮动窗口按钮上半部分被当成拖动区；独立聊天窗按钮已检查全区域命中。\n- 修复群切换时管理人数缓存串号，以及全部成员均属于管理团队的小群无法更新精确人数的问题。\n- 修复布局页把「消息 N 条未读」「联系人 N 个通知」记录成无数入口；已有缓存会合并清理。\n- 修复从插件设置切回 QQ 原生设置后两个导航项同时高亮。\n- 设置页改为只滚当前分区正文，标签栏不再被滚动内容覆盖。\n- 会话选中色遵守「配色 → 选中项」，不再固定使用强调色。\n\n## 新增\n\n- 置顶会话分组：数量、小标题折叠、图钉标记和可选强调色。分组采用侧栏同源半透明底板，不使用分隔线。\n- TG / 经典 / TIM 聊天布局；头像可在消息开头或末尾。\n- 纯图片消息可隐藏昵称、头衔；含正文或引用的消息保留发送者信息。\n- 正文、昵称、头衔字号分别设置，并限制字号层级与长昵称宽度。\n- 可隐藏未选择会话时中央的 QQ 图标。\n- 左侧底部快捷入口可选收藏、邮箱或跟随 QQ，复用原生组件。\n- 本地 H.264 MP4 / WebM 视频壁纸：静音循环、首帧取色，隐藏窗口时暂停；系统启用减少动态效果时显示首帧。视频上限 100 MB，保存在本机 IndexedDB 中；视频暂不支持自定义裁剪选区。\n- 安装器增加开机自动启动选项，通过当前用户启动文件夹的快捷方式运行，带正确工作目录；卸载时清理。\n\n## 下载\n\n- 首次安装或希望一次装好：`SnowLora-Liuli-Installer-2.0.0.exe`，包含 SnowLora 本体、设置页和琉璃主题。\n- 已装 SnowLora：下载 `qqnt-liuli-theme-1.3.5+snowlora.3.zip`，在「QQ 设置 → SnowLora → 从本地安装」安装，然后重启 QQ。索引可访问时也可在线更新。\n- `SnowLora-Liuli-Installer-CLI.exe` 用于命令行安装。\n- QQ 增强不随安装器分发，也不进入插件索引；请从 [作者仓库](https://github.com/LilycleHeart/qqnt-enhance/releases) 下载。\n\n安装器未签名。升级会保留已有插件、用户开关与配置。纯本体安装器在 [SnowLuma/SnowLora](https://github.com/SnowLuma/SnowLora/releases/tag/v0.3.0)，不包含主题。\n\n## 尚未完成\n\n经典模式下标题栏悬浮的小宽度适配、图片查看器进一步适配仍在处理。这次不宣称这些问题已经修复；频道适配不在计划内。\n\n加载器 [SnowLora](https://github.com/SnowLuma/SnowLora) 由 MliKiowa 开发，SnowLuma 维护，MIT 许可。\n"
+      "url": "https://github.com/LilycleHeart/qqnt-liuli-theme/releases/download/v1.3.5%2Bsnowlora.4/qqnt-liuli-theme-1.3.5%2Bsnowlora.4.zip",
+      "sha256": "7f4e76e9fe0e009b3c9b520a1a0b52ccabf93ee9986f295baa3041b286be8533",
+      "size": 210140,
+      "notes": "# 琉璃 1.3.5+snowlora.4\n\n本版在 `.3` 的置顶分组、聊天布局、视频壁纸等功能基础上补充修复。适配 Windows QQ 9.9.36-53644，更新后重启 QQ。\n\n- 新增「布局 → 显示边缘提示标记」开关，可隐藏窗口左上、右上短横线和左侧竖线。只隐藏标记，鼠标移到边缘仍然能够唤出控件（#65）。\n- 连续消息分组优先使用 QQ 消息记录中的发送者 ID，避免单聊缺昵称或头像节点复用导致分组不稳定。不同聊天区域、系统提示、时间标记及超过五分钟的消息不会合并（#31，部分修复）。\n- 个人信息悬浮胶囊为右侧窗口按钮保留空间，长昵称和签名省略显示，修复窄窗口内容越界。已检查 320 / 420 / 580px 的隔离布局（#52）。\n- 图片查看器标题栏、底部工具栏跟随主题材质和图标颜色；保持图片缩放、位置、旋转和点击行为，图片几何检查无变化（#27）。\n\n下载 `SnowLora-Liuli-Installer-2.0.0.exe` 可一次安装 SnowLora 与琉璃；已安装 SnowLora 可用主题 zip 在设置页本地安装。纯本体版仍在 SnowLuma/SnowLora，不带插件。\n\n安装器与 `.3` 相同，包含开机自动启动选项；QQ 增强不随安装器分发。索引仓库保持私有时在线更新不可访问，使用本地安装。\n\n本版不包含气泡最大宽度调节；#31 里剩余的混合消息排版问题继续跟进。频道适配不在计划内。QQ 9.9.37 及更新版本未验证。\n\n加载器 SnowLora 由 MliKiowa 开发，SnowLuma 维护，MIT 许可。\n"
     }
   ]
 }
