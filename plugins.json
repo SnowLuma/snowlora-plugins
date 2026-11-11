@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-11T09:20:42Z",
+  "updatedAt": "2026-11-11T10:12:56Z",
   "snowlora": {
     "version": "0.3.0",
     "url": "https://github.com/SnowLuma/SnowLora/releases/latest"
@@ -25,12 +25,12 @@
       "author": "LilycleHeart",
       "repo": "LilycleHeart/qqnt-liuli-theme",
       "description": "毛玻璃风格的 QQNT 主题，支持壁纸、配色和动效",
-      "version": "1.3.5+snowlora.4",
+      "version": "1.3.5+snowlora.2",
       "minSnowLora": "0.3.0",
-      "url": "https://github.com/LilycleHeart/qqnt-liuli-theme/releases/download/v1.3.5%2Bsnowlora.4/qqnt-liuli-theme-1.3.5%2Bsnowlora.4.zip",
-      "sha256": "7f4e76e9fe0e009b3c9b520a1a0b52ccabf93ee9986f295baa3041b286be8533",
-      "size": 210140,
-      "notes": "# 琉璃 1.3.5+snowlora.4\n\n本版在 `.3` 的置顶分组、聊天布局、视频壁纸等功能基础上补充修复。适配 Windows QQ 9.9.36-53644，更新后重启 QQ。\n\n- 新增「布局 → 显示边缘提示标记」开关，可隐藏窗口左上、右上短横线和左侧竖线。只隐藏标记，鼠标移到边缘仍然能够唤出控件（#65）。\n- 连续消息分组优先使用 QQ 消息记录中的发送者 ID，避免单聊缺昵称或头像节点复用导致分组不稳定。不同聊天区域、系统提示、时间标记及超过五分钟的消息不会合并（#31，部分修复）。\n- 个人信息悬浮胶囊为右侧窗口按钮保留空间，长昵称和签名省略显示，修复窄窗口内容越界。已检查 320 / 420 / 580px 的隔离布局（#52）。\n- 图片查看器标题栏、底部工具栏跟随主题材质和图标颜色；保持图片缩放、位置、旋转和点击行为，图片几何检查无变化（#27）。\n\n下载 `SnowLora-Liuli-Installer-2.0.0.exe` 可一次安装 SnowLora 与琉璃；已安装 SnowLora 可用主题 zip 在设置页本地安装。纯本体版仍在 SnowLuma/SnowLora，不带插件。\n\n安装器与 `.3` 相同，包含开机自动启动选项；QQ 增强不随安装器分发。索引仓库保持私有时在线更新不可访问，使用本地安装。\n\n本版不包含气泡最大宽度调节；#31 里剩余的混合消息排版问题继续跟进。频道适配不在计划内。QQ 9.9.37 及更新版本未验证。\n\n加载器 SnowLora 由 MliKiowa 开发，SnowLuma 维护，MIT 许可。\n"
+      "url": "https://github.com/LilycleHeart/qqnt-liuli-theme/releases/download/v1.3.5%2Bsnowlora.2/qqnt-liuli-theme-1.3.5%2Bsnowlora.2.zip",
+      "sha256": "ca94fca74bcc1629801a37948063675e441e37a27757bbe982ecb00d1a5266c4",
+      "size": 188968,
+      "notes": "SnowLora 版首个上架版本。\n- 修复设置页标题显示成「琉璃通用」的问题\n- 源码已移到 main 分支，LiteLoader 版在 liteloader 分支"
     }
   ]
 }
