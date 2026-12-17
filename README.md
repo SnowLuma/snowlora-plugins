@@ -30,11 +30,11 @@ SnowLora 是 QQNT（QQ 9.9.x，Electron 40）的外部注入器：`snowlora.exe`
 
 完整步骤、撤回方式和首次上架要求见 [docs/submit.md](docs/submit.md)。
 
-## 仓库目前私有
+## 在线更新与本地安装
 
-本仓库尚未公开。设置页请求上面的 raw 地址会拿到 404，因此显示「更新源暂不可用」（404 / 网络错误都按这个处理，不弹错误框）；插件管理（开关、打开目录）照常可用。
+设置页从公开索引读取插件版本和下载链接。新版 SnowLora 只检查插件更新，不检查本体版本；索引中的顶层 `snowlora` 字段为格式兼容保留，不作为公开下载入口。
 
-私有期间安装插件用设置页的「从本地安装」：选择开发者仓库 release 里的 `<id>-<version>.zip`，页面显示包里的 id、名称、版本并提示「来自本地文件，未经校验」，确认后安装。本地包没有索引里的 `sha256` 可对照，所以必须人工确认；确认后仍然走安全解压、备份、规则合并、回滚那套流程，和在线的完全一致。
+离线时也可在设置页选择「从本地安装」，使用插件仓库 release 里的 `<id>-<version>.zip`。本地安装不使用在线索引的 SHA-256，确认文件来源可信后再安装。
 
 ## 插件列表
 
@@ -79,7 +79,7 @@ snowlora-plugins/
 node tools/validate-index.mjs plugins.json
 
 # 只检查自己那个条目：下载 zip、校验 sha256 / size / zip 结构 / 自描述清单
-node tools/validate-index.mjs plugins.json --download --only qq-enhance
+node tools/validate-index.mjs plugins.json --download --only qqnt-liuli-theme
 
 # 校验脚本和打包工具的自测（在仓库根目录跑）
 node --test tools/validate-index.test.mjs tools/pack-plugin.test.mjs
